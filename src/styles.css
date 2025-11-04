@@ -1,0 +1,14 @@
+body{
+    margin: 0;
+    
+}
+.container{
+    padding: 20px;
+    height: 100%;
+}
+@media (min-width: 600px){
+    .container{
+        padding: 0 341px;
+    
+    }
+}

@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+}
+
+.container {
+  height: 100%;
+  padding: 20px;
+}
+
+@media (width >= 600px) {
+  .container {
+    padding: 0 341px;
+  }
+}
+/*# sourceMappingURL=custom-elemets.4d663569.css.map */
